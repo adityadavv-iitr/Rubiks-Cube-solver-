@@ -145,7 +145,7 @@ The IDA\* solver uses pre-computed pattern databases containing optimal distance
 
 ## Author & Contributors
 
-- Created by Dhiraj Sarswa
+- Created by Aditya Yadav
 
 ## Notes
 
